@@ -7,5 +7,10 @@ pipeline {
                 echo 'Hello World python'
             }
         }
+         stage('Hi') {
+            steps {
+                echo 'devops'
+            }
+        }
     }
 }
